@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>こびと図鑑</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🍑 ももじり観察室 🍑</h1>
+    <p>―― 静かに潜む、謎の生物 ――</p>
+</header>
+
+<div class="section">
+
+<div class="card">
+    <img src="images/image1.jpg" alt="">
+    <div class="card-content">
+        <h2>① プロフィール</h2>
+        <p>
+            名称・ カクレモモジリ
+        </p>
+            体長・ 約15センチ</p>
+            <p>
+                生息地・ 桃園など
+            </p>
+    </div>
+</div>
+
+<div class="card">
+    <img src="images/image2.jpg" alt="">
+    <div class="card-content">
+        <h2>② 特徴</h2>
+        <p>
+            全身ピンクタイツのような風貌
+        </p>
+        手のひらサイズで某小さくてかわいいやつを彷彿とさせる
+    </div>
+</div>
+
+<div class="card">
+    <img src="images/image3.jpg" alt="">
+    <div class="card-content">
+        <h2>③ 生態</h2>
+        <p>
+            熟れた桃の実に寄生して生きるコビトで
+            桃の糖分を吸って生活している
+        </p>
+        <p>
+            まだ青い果実には全く興味がなく、見向きもしない
+        </p>
+        熟れた桃があるところにだけ笑顔あり
+    </div>
+</div>
+
+<div class="card">
+    <img src="images/image4.jpg" alt="">
+    <div class="card-content">
+        <h2>④ 発見場所</h2>
+        <p>
+            ・桃園(モモ畑)
+                </p>
+                ・石川県白山市鶴来地区に目撃情報アリ
+    </div>
+</div>
+
+<div class="button-area">
+    <button onclick="alert('🍑 近くにモモジリがいる気がする…')">
+        見つける
+    </button><br>
+
+<a href="https://www.google.com/search?q=こびと図鑑 公式" target="_blank" class="link-btn">
+    公式サイトへ
+</a>   
+<a href="https://www.youtube.com/results?search_query=こびと図鑑" target="_blank" class="link-btn">
+    公式YouTubeを見る
+</a>
+</div>
+
+</div>
+
+<footer>
+    <p>© モモジリ観察室</p>
+</footer>
+
+<script>
+const cards = document.querySelectorAll(".card");
+
+window.addEventListener("scroll", () => {
+    const trigger = window.innerHeight * 0.85;
+    cards.forEach(card => {
+        const top = card.getBoundingClientRect().top;
+        if (top < trigger) {
+            card.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
